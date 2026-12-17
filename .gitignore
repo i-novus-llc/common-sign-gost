@@ -11,3 +11,8 @@
 
 # Maven
 target
+.m2/
+
+# Local environment credentials
+.env-local
+.env-local-in
